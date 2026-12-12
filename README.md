@@ -4,7 +4,11 @@ Proyecto de Goura Hari Munera Hernández para la semana 3. Muestra las condicion
 
 Se hizo con React y Vite. La navegación usa React Router. Los datos se consultan con `fetch` a la API de Open-Meteo (`https://api.open-meteo.com/v1/forecast`). La información cambia según la consulta y requiere conexión a Internet.
 
-## Ejecutar
+## Abrir la aplicación
+
+Descomprimir el ZIP y abrir `index.html` con doble clic. Se necesita Internet para consultar los datos del clima. Si no hay conexión, la aplicación muestra un error y permite reintentar.
+
+## Editar el proyecto
 
 Se necesita Node.js. En la carpeta del proyecto:
 
@@ -13,7 +17,7 @@ npm install
 npm run dev
 ```
 
-Abrir la dirección local que aparece en la terminal. Para comprobar la compilación: `npm run build`.
+Vite abrirá `app.html` en la dirección local. Después de editar el código de `src/`, usar `npm run build` para volver a generar el `index.html` que funciona con doble clic.
 
 ## Organización
 
